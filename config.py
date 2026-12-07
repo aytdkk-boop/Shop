@@ -1,5 +1,5 @@
 # config.py - Конфигурация
-BOT_TOKEN = "9114450422:AAEjTVSfq_wDP75dHoHkipTWc9GWdu2MWWc"
+BOT_TOKEN = "9114450422:AAF847J34GCumFkFr0UJYAf6JJjGWjGRovg"
 PROXY_FILE = 'proxy.txt'
 PROXY_ROTATION = False
 
